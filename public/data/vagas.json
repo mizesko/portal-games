@@ -1,17 +1,45 @@
 [
   {
-    "vagaId": "05a01d260e915d65",
-    "titulo": "Software Engineer (Unity) - Remote Work",
+    "vagaId": "aaa5d13a7eaeb265",
+    "titulo": "UX Designer | EMEA | Contract",
+    "estudio": "Fueled",
+    "area": "UI/UX",
+    "modelo": "Remoto",
+    "local": "Remoto (EMEA)",
+    "senioridade": "Entrada / Não especificado",
+    "descricao": "Location: Remote — EMEA (Open to applicants in Europe, the Middle East and Africa) Fueled is a leading digital strategy, design, and engineering agency. We are a 300+ person team that has designed and built hundreds of digital products and experiences for brands like Google, Apple, The New York Times, ESPN, Victoria’s Secret, MGM Resorts, Albertsons, and CLEAR. As a UX Designer at Fueled, you’ll thrive by embracing ambiguity and turning it into an opportunity. You’ll use each new problem as a ch",
+    "link": "https://jobicy.com/jobs/158378-ux-designer-emea-contract",
+    "fonte": "Jobicy",
+    "dataPublicacao": "2026-12-02T03:25:21.000Z",
+    "dataColeta": "2026-12-02T08:26:31.085Z"
+  },
+  {
+    "vagaId": "26e8666c80464ecf",
+    "titulo": "3D Designer (Unreal Engine) - Remote Work | REF#309206",
     "estudio": "BairesDev",
     "area": "Outros",
     "modelo": "Remoto",
+    "local": "São Paulo, São Paulo, Brazil",
+    "senioridade": "Entrada / Não especificado",
+    "descricao": "Vaga no LinkedIn: 3D Designer (Unreal Engine) - Remote Work | REF#309206 na BairesDev (São Paulo, São Paulo, Brazil). Veja detalhes no link oficial.",
+    "link": "https://br.linkedin.com/jobs/view/3d-designer-unreal-engine-remote-work-ref%23309206-at-bairesdev-4487021405",
+    "fonte": "LinkedIn",
+    "dataPublicacao": "2026-12-01T00:00:00.000Z",
+    "dataColeta": "2026-12-02T08:26:31.746Z"
+  },
+  {
+    "vagaId": "787885f182445b00",
+    "titulo": "Design for motion, Storyboards & Style Frames",
+    "estudio": "Represent Studio",
+    "area": "Arte & Ilustração",
+    "modelo": "Remoto",
     "local": "Brazil",
     "senioridade": "Entrada / Não especificado",
-    "descricao": "Vaga no LinkedIn: Software Engineer (Unity) - Remote Work na BairesDev (Brazil). Veja detalhes no link oficial.",
-    "link": "https://br.linkedin.com/jobs/view/software-engineer-unity-remote-work-at-bairesdev-4496225440",
+    "descricao": "Vaga no LinkedIn: Design for motion, Storyboards & Style Frames na Represent Studio (Brazil). Veja detalhes no link oficial.",
+    "link": "https://br.linkedin.com/jobs/view/design-for-motion-storyboards-style-frames-at-represent-studio-4496599488",
     "fonte": "LinkedIn",
-    "dataPublicacao": "2026-11-30T00:00:00.000Z",
-    "dataColeta": "2026-11-30T23:53:26.630Z"
+    "dataPublicacao": "2026-12-01T00:00:00.000Z",
+    "dataColeta": "2026-12-02T08:26:37.390Z"
   },
   {
     "vagaId": "3e2b0161009c2249",
@@ -25,35 +53,7 @@
     "link": "https://br.linkedin.com/jobs/view/ui-artist-at-epic-games-4405729181",
     "fonte": "LinkedIn",
     "dataPublicacao": "2026-11-29T00:00:00.000Z",
-    "dataColeta": "2026-11-30T23:53:23.744Z"
-  },
-  {
-    "vagaId": "a47885550eeb558e",
-    "titulo": "UI Artist",
-    "estudio": "Epic Games",
-    "area": "Outros",
-    "modelo": "Remoto",
-    "local": "Greater Porto Alegre",
-    "senioridade": "Entrada / Não especificado",
-    "descricao": "Vaga no LinkedIn: UI Artist na Epic Games (Greater Porto Alegre). Veja detalhes no link oficial.",
-    "link": "https://br.linkedin.com/jobs/view/ui-artist-at-epic-games-4416105054",
-    "fonte": "LinkedIn",
-    "dataPublicacao": "2026-11-28T00:00:00.000Z",
-    "dataColeta": "2026-11-30T23:53:19.617Z"
-  },
-  {
-    "vagaId": "26e8666c80464ecf",
-    "titulo": "3D Designer (Unreal Engine) - Remote Work | REF#309206",
-    "estudio": "BairesDev",
-    "area": "Outros",
-    "modelo": "Remoto",
-    "local": "São Paulo, São Paulo, Brazil",
-    "senioridade": "Entrada / Não especificado",
-    "descricao": "Vaga no LinkedIn: 3D Designer (Unreal Engine) - Remote Work | REF#309206 na BairesDev (São Paulo, São Paulo, Brazil). Veja detalhes no link oficial.",
-    "link": "https://br.linkedin.com/jobs/view/3d-designer-unreal-engine-remote-work-ref%23309206-at-bairesdev-4487021405",
-    "fonte": "LinkedIn",
-    "dataPublicacao": "2026-11-25T00:00:00.000Z",
-    "dataColeta": "2026-11-30T23:53:18.799Z"
+    "dataColeta": "2026-12-02T08:26:32.623Z"
   },
   {
     "vagaId": "022f9963a2c0625a",
@@ -67,7 +67,7 @@
     "link": "https://job-boards.greenhouse.io/wildlifestudios/jobs/8944410002",
     "fonte": "Greenhouse",
     "dataPublicacao": "2026-11-17T13:14:36.000Z",
-    "dataColeta": "2026-11-30T23:53:17.566Z"
+    "dataColeta": "2026-12-02T08:26:30.549Z"
   },
   {
     "vagaId": "a9dbcae4679cadda",
@@ -81,7 +81,7 @@
     "link": "https://br.linkedin.com/jobs/view/unity-developer-remote-work-ref%23310419-at-bairesdev-4491701837",
     "fonte": "LinkedIn",
     "dataPublicacao": "2026-11-17T00:00:00.000Z",
-    "dataColeta": "2026-11-30T23:53:18.799Z"
+    "dataColeta": "2026-12-02T08:26:31.746Z"
   },
   {
     "vagaId": "f7d32b02799c32a1",
@@ -95,35 +95,21 @@
     "link": "https://br.linkedin.com/jobs/view/tech-art-intern-at-wildlife-studios-4491192482",
     "fonte": "LinkedIn",
     "dataPublicacao": "2026-11-17T00:00:00.000Z",
-    "dataColeta": "2026-11-30T23:53:20.379Z"
-  },
-  {
-    "vagaId": "0545cd8e8c700ff5",
-    "titulo": "Analista de Testes / QA (Quality Assurance)",
-    "estudio": "Supernova",
-    "area": "QA & Game Tester",
-    "modelo": "Não informado",
-    "local": "São Paulo, São Paulo, Brazil",
-    "senioridade": "Entrada / Não especificado",
-    "descricao": "Vaga no LinkedIn: Analista de Testes / QA (Quality Assurance) na Supernova (São Paulo, São Paulo, Brazil). Veja detalhes no link oficial.",
-    "link": "https://br.linkedin.com/jobs/view/analista-de-testes-qa-quality-assurance-at-supernova-4490464748",
-    "fonte": "LinkedIn",
-    "dataPublicacao": "2026-11-17T00:00:00.000Z",
-    "dataColeta": "2026-11-30T23:53:34.701Z"
+    "dataColeta": "2026-12-02T08:26:33.430Z"
   },
   {
     "vagaId": "25c56b8388a00b93",
     "titulo": "FQA - Game Tester - Vaga afirmativa para PCD",
     "estudio": "TestFly",
     "area": "QA & Game Tester",
-    "modelo": "Não informado",
+    "modelo": "Remoto",
     "local": "Greater São Paulo Area",
     "senioridade": "Entrada / Não especificado",
     "descricao": "Vaga no LinkedIn: FQA - Game Tester - Vaga afirmativa para PCD na TestFly (Greater São Paulo Area). Veja detalhes no link oficial.",
     "link": "https://br.linkedin.com/jobs/view/fqa-game-tester-vaga-afirmativa-para-pcd-at-testfly-4489915566",
     "fonte": "LinkedIn",
     "dataPublicacao": "2026-11-11T00:00:00.000Z",
-    "dataColeta": "2026-11-30T23:53:25.837Z"
+    "dataColeta": "2026-12-02T08:26:38.702Z"
   },
   {
     "vagaId": "51b3e3110f674d08",
@@ -137,7 +123,7 @@
     "link": "https://job-boards.greenhouse.io/wildlifestudios/jobs/8635029002",
     "fonte": "Greenhouse",
     "dataPublicacao": "2026-11-05T14:32:03.000Z",
-    "dataColeta": "2026-11-30T23:53:17.566Z"
+    "dataColeta": "2026-12-02T08:26:30.549Z"
   },
   {
     "vagaId": "54892be3e3b0bcaf",
@@ -151,7 +137,7 @@
     "link": "https://br.linkedin.com/jobs/view/unity-software-development-engineer-in-test-sdet-at-game-companies-4494553430",
     "fonte": "LinkedIn",
     "dataPublicacao": "2026-11-05T00:00:00.000Z",
-    "dataColeta": "2026-11-30T23:53:25.837Z"
+    "dataColeta": "2026-12-02T08:26:39.545Z"
   },
   {
     "vagaId": "1006ac32e2ecb88d",
@@ -165,7 +151,7 @@
     "link": "https://br.linkedin.com/jobs/view/illustrator-diy-craft-designer-at-petra-brands-4494608776",
     "fonte": "LinkedIn",
     "dataPublicacao": "2026-10-31T00:00:00.000Z",
-    "dataColeta": "2026-11-30T23:53:21.629Z"
+    "dataColeta": "2026-12-02T08:26:34.874Z"
   },
   {
     "vagaId": "973b1e2724ceb9b5",
@@ -179,21 +165,21 @@
     "link": "https://careers.roblox.com/jobs/7705949?gh_jid=7705949",
     "fonte": "Greenhouse",
     "dataPublicacao": "2026-10-22T21:23:59.000Z",
-    "dataColeta": "2026-11-30T23:53:18.255Z"
+    "dataColeta": "2026-12-02T08:26:31.228Z"
   },
   {
     "vagaId": "176972a0b72a375b",
     "titulo": "Firmware QA Engineer",
     "estudio": "Game Companies",
     "area": "QA & Game Tester",
-    "modelo": "Não informado",
+    "modelo": "Remoto",
     "local": "São Paulo, São Paulo, Brazil",
     "senioridade": "Entrada / Não especificado",
     "descricao": "Vaga no LinkedIn: Firmware QA Engineer na Game Companies (São Paulo, São Paulo, Brazil). Veja detalhes no link oficial.",
     "link": "https://br.linkedin.com/jobs/view/firmware-qa-engineer-at-game-companies-4487427647",
     "fonte": "LinkedIn",
     "dataPublicacao": "2026-10-16T00:00:00.000Z",
-    "dataColeta": "2026-11-30T23:53:25.837Z"
+    "dataColeta": "2026-12-02T08:26:38.702Z"
   },
   {
     "vagaId": "6251ab753d6ddac5",
@@ -207,7 +193,7 @@
     "link": "https://careers.roblox.com/jobs/7736682?gh_jid=7736682",
     "fonte": "Greenhouse",
     "dataPublicacao": "2026-10-14T00:05:20.000Z",
-    "dataColeta": "2026-11-30T23:53:18.261Z"
+    "dataColeta": "2026-12-02T08:26:31.234Z"
   },
   {
     "vagaId": "8ce5798abb2ddf4f",
@@ -221,21 +207,21 @@
     "link": "https://jobs.lever.co/xsolla/4eb71eae-b475-45e2-899d-b6de4980721d",
     "fonte": "Lever",
     "dataPublicacao": "2026-10-02T18:15:02.479Z",
-    "dataColeta": "2026-11-30T23:53:28.448Z"
+    "dataColeta": "2026-12-02T08:26:36.407Z"
   },
   {
     "vagaId": "5a3e88738c023c48",
     "titulo": "Concept Artist Environment/Props - Talent Pool (LATAM)",
     "estudio": "Side",
     "area": "Arte & Ilustração",
-    "modelo": "Remoto",
+    "modelo": "Não informado",
     "local": "Greater São Paulo Area",
     "senioridade": "Assistente / Banco de Talentos",
     "descricao": "Vaga no LinkedIn: Concept Artist Environment/Props - Talent Pool (LATAM) na Side (Greater São Paulo Area). Veja detalhes no link oficial.",
     "link": "https://br.linkedin.com/jobs/view/concept-artist-environment-props-talent-pool-latam-at-side-4465125654",
     "fonte": "LinkedIn",
     "dataPublicacao": "2026-09-11T00:00:00.000Z",
-    "dataColeta": "2026-11-30T23:53:19.617Z"
+    "dataColeta": "2026-12-02T08:26:33.430Z"
   },
   {
     "vagaId": "587fb9a3257fbef0",
@@ -249,21 +235,21 @@
     "link": "https://br.linkedin.com/jobs/view/concept-artist-character-talent-pool-latam-at-side-4465128564",
     "fonte": "LinkedIn",
     "dataPublicacao": "2026-09-11T00:00:00.000Z",
-    "dataColeta": "2026-11-30T23:53:20.379Z"
+    "dataColeta": "2026-12-02T08:26:33.430Z"
   },
   {
     "vagaId": "6ec34d06831e0c15",
     "titulo": "FQA Game Tester | Inglês Intermediario",
     "estudio": "TestFly",
     "area": "QA & Game Tester",
-    "modelo": "Não informado",
+    "modelo": "Remoto",
     "local": "Greater São Paulo Area",
     "senioridade": "Entrada / Não especificado",
     "descricao": "Vaga no LinkedIn: FQA Game Tester | Inglês Intermediario na TestFly (Greater São Paulo Area). Veja detalhes no link oficial.",
     "link": "https://br.linkedin.com/jobs/view/fqa-game-tester-ingl%C3%AAs-intermediario-at-testfly-4454504051",
     "fonte": "LinkedIn",
     "dataPublicacao": "2026-08-14T00:00:00.000Z",
-    "dataColeta": "2026-11-30T23:53:25.837Z"
+    "dataColeta": "2026-12-02T08:26:38.702Z"
   },
   {
     "vagaId": "208a0edc51ac1d7e",
@@ -277,7 +263,21 @@
     "link": "https://editorapaninibrasil.gupy.io/job/eyJqb2JJZCI6MTE1OTM0NzYsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate",
     "fonte": "Gupy",
     "dataPublicacao": "2026-07-06T23:19:36.849Z",
-    "dataColeta": "2026-11-30T23:53:18.185Z"
+    "dataColeta": "2026-12-02T08:26:31.712Z"
+  },
+  {
+    "vagaId": "bc33fdb5ac994fa3",
+    "titulo": "VFX Artist – Open Application | Artiste spécialiste des effets visuels - candidature libre",
+    "estudio": "Larian",
+    "area": "Arte & Ilustração",
+    "modelo": "Não informado",
+    "local": "Any/Tous les studios",
+    "senioridade": "Entrada / Não especificado",
+    "descricao": "(Version française ci-dessous) Thank you for your interest in a career at Larian Studios! We’re always looking to connect with talented and passionate developers — especially those with expertise in visual effects. While we may not have an immediate opening at this time, by applying to this listing, you're expressing your interest in being considered for future opportunities at Larian Studios. As a VFX Artist in our open application, you may be contacted when a role opens up that aligns with you",
+    "link": "https://jobs.lever.co/larian/04cb183c-c7a0-42a5-93f9-8782b9b198a9",
+    "fonte": "Lever",
+    "dataPublicacao": "2025-05-15T10:57:35.766Z",
+    "dataColeta": "2026-12-02T08:26:30.850Z"
   },
   {
     "vagaId": "27238260ef041b62",
@@ -291,7 +291,7 @@
     "link": "https://institutoeldorado.gupy.io/job/eyJqb2JJZCI6NjQ3ODMzNCwic291cmNlIjoibWNwX2NhbmRpZGF0ZSJ9?jobBoardSource=mcp_candidate",
     "fonte": "Gupy",
     "dataPublicacao": "2023-12-21T11:54:06.005Z",
-    "dataColeta": "2026-11-30T23:53:18.470Z"
+    "dataColeta": "2026-12-02T08:26:32.245Z"
   },
   {
     "vagaId": "4ff0a0b61e511725",
@@ -305,6 +305,6 @@
     "link": "https://sejaumcriadordeexperiencias.gupy.io/job/eyJqb2JJZCI6MjU5MDgzMywic291cmNlIjoibWNwX2NhbmRpZGF0ZSJ9?jobBoardSource=mcp_candidate",
     "fonte": "Gupy",
     "dataPublicacao": "2022-07-12T14:01:51.000Z",
-    "dataColeta": "2026-11-30T23:53:18.185Z"
+    "dataColeta": "2026-12-02T08:26:31.712Z"
   }
 ]
