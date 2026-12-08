@@ -1,6 +1,6 @@
 [
   {
-    "vagaId": "dec88466d87a5687",
+    "vagaId": "b1e1dfa0c519e9ac",
     "titulo": "Unity Developer - Remote Work",
     "estudio": "BairesDev",
     "area": "Outros",
@@ -8,10 +8,52 @@
     "local": "São Paulo, São Paulo, Brazil",
     "senioridade": "Entrada / Não especificado",
     "descricao": "Vaga no LinkedIn: Unity Developer - Remote Work na BairesDev (São Paulo, São Paulo, Brazil). Veja detalhes no link oficial.",
-    "link": "https://br.linkedin.com/jobs/view/unity-developer-remote-work-at-bairesdev-4497575250",
+    "link": "https://br.linkedin.com/jobs/view/unity-developer-remote-work-at-bairesdev-4498633007",
+    "fonte": "LinkedIn",
+    "dataPublicacao": "2026-12-07T00:00:00.000Z",
+    "dataColeta": "2026-12-08T00:16:09.934Z"
+  },
+  {
+    "vagaId": "47a08acb6d936cc1",
+    "titulo": "3D Artist",
+    "estudio": "Sul Design",
+    "area": "Arte & Ilustração",
+    "modelo": "Remoto",
+    "local": "Curitiba, Paraná, Brazil",
+    "senioridade": "Entrada / Não especificado",
+    "descricao": "Vaga no LinkedIn: 3D Artist na Sul Design (Curitiba, Paraná, Brazil). Veja detalhes no link oficial.",
+    "link": "https://br.linkedin.com/jobs/view/3d-artist-at-sul-design-4496476139",
+    "fonte": "LinkedIn",
+    "dataPublicacao": "2026-12-07T00:00:00.000Z",
+    "dataColeta": "2026-12-08T00:16:14.466Z"
+  },
+  {
+    "vagaId": "84aa3e05a96fc1da",
+    "titulo": "Motion Designer, Style Frames & Storyboards (we animate)",
+    "estudio": "Represent Studio",
+    "area": "Arte & Ilustração",
+    "modelo": "Remoto",
+    "local": "Brazil",
+    "senioridade": "Entrada / Não especificado",
+    "descricao": "Vaga no LinkedIn: Motion Designer, Style Frames & Storyboards (we animate) na Represent Studio (Brazil). Veja detalhes no link oficial.",
+    "link": "https://br.linkedin.com/jobs/view/motion-designer-style-frames-storyboards-we-animate-at-represent-studio-4498813211",
     "fonte": "LinkedIn",
     "dataPublicacao": "2026-12-04T00:00:00.000Z",
-    "dataColeta": "2026-12-07T02:58:14.663Z"
+    "dataColeta": "2026-12-08T00:16:12.738Z"
+  },
+  {
+    "vagaId": "b38c228711311446",
+    "titulo": "Software Quality Assurance Analyst",
+    "estudio": "Handoff",
+    "area": "QA & Game Tester",
+    "modelo": "Não informado",
+    "local": "São Paulo, São Paulo, Brazil",
+    "senioridade": "Entrada / Não especificado",
+    "descricao": "Vaga no LinkedIn: Software Quality Assurance Analyst na Handoff (São Paulo, São Paulo, Brazil). Veja detalhes no link oficial.",
+    "link": "https://br.linkedin.com/jobs/view/software-quality-assurance-analyst-at-handoff-4499278267",
+    "fonte": "LinkedIn",
+    "dataPublicacao": "2026-12-04T00:00:00.000Z",
+    "dataColeta": "2026-12-08T00:16:17.677Z"
   },
   {
     "vagaId": "15cbca9bdbbb1a3a",
@@ -25,7 +67,7 @@
     "link": "https://jobicy.com/jobs/166416-3d-game-environment-artist",
     "fonte": "Jobicy",
     "dataPublicacao": "2026-12-03T13:36:22.000Z",
-    "dataColeta": "2026-12-07T02:58:13.957Z"
+    "dataColeta": "2026-12-08T00:16:09.789Z"
   },
   {
     "vagaId": "ec877161ced49fdd",
@@ -39,7 +81,7 @@
     "link": "https://br.linkedin.com/jobs/view/junior-concept-artist-%E2%80%93-gaming-marketing-at-virtual-athletics-league-4497342452",
     "fonte": "LinkedIn",
     "dataPublicacao": "2026-12-03T00:00:00.000Z",
-    "dataColeta": "2026-12-07T02:58:30.831Z"
+    "dataColeta": "2026-12-08T00:16:26.643Z"
   },
   {
     "vagaId": "26e8666c80464ecf",
@@ -53,7 +95,7 @@
     "link": "https://br.linkedin.com/jobs/view/3d-designer-unreal-engine-remote-work-ref%23309206-at-bairesdev-4487021405",
     "fonte": "LinkedIn",
     "dataPublicacao": "2026-12-01T00:00:00.000Z",
-    "dataColeta": "2026-12-07T02:58:15.468Z"
+    "dataColeta": "2026-12-08T00:16:11.508Z"
   },
   {
     "vagaId": "787885f182445b00",
@@ -67,21 +109,21 @@
     "link": "https://br.linkedin.com/jobs/view/design-for-motion-storyboards-style-frames-at-represent-studio-4496599488",
     "fonte": "LinkedIn",
     "dataPublicacao": "2026-12-01T00:00:00.000Z",
-    "dataColeta": "2026-12-07T02:58:16.747Z"
+    "dataColeta": "2026-12-08T00:16:12.738Z"
   },
   {
-    "vagaId": "05a01d260e915d65",
-    "titulo": "Software Engineer (Unity) - Remote Work",
-    "estudio": "BairesDev",
-    "area": "Outros",
-    "modelo": "Remoto",
-    "local": "Brazil",
+    "vagaId": "71c232c39aabda34",
+    "titulo": "Analista de QA (Quality Assurance)",
+    "estudio": "Hands On",
+    "area": "QA & Game Tester",
+    "modelo": "Não informado",
+    "local": "Greater São Paulo Area",
     "senioridade": "Entrada / Não especificado",
-    "descricao": "Vaga no LinkedIn: Software Engineer (Unity) - Remote Work na BairesDev (Brazil). Veja detalhes no link oficial.",
-    "link": "https://br.linkedin.com/jobs/view/software-engineer-unity-remote-work-at-bairesdev-4496225440",
+    "descricao": "Vaga no LinkedIn: Analista de QA (Quality Assurance) na Hands On (Greater São Paulo Area). Veja detalhes no link oficial.",
+    "link": "https://br.linkedin.com/jobs/view/analista-de-qa-quality-assurance-at-hands-on-4494595771",
     "fonte": "LinkedIn",
-    "dataPublicacao": "2026-11-30T00:00:00.000Z",
-    "dataColeta": "2026-12-07T02:58:22.445Z"
+    "dataPublicacao": "2026-12-01T00:00:00.000Z",
+    "dataColeta": "2026-12-08T00:16:25.864Z"
   },
   {
     "vagaId": "3e2b0161009c2249",
@@ -95,7 +137,7 @@
     "link": "https://br.linkedin.com/jobs/view/ui-artist-at-epic-games-4405729181",
     "fonte": "LinkedIn",
     "dataPublicacao": "2026-11-29T00:00:00.000Z",
-    "dataColeta": "2026-12-07T02:58:15.468Z"
+    "dataColeta": "2026-12-08T00:16:11.508Z"
   },
   {
     "vagaId": "a47885550eeb558e",
@@ -109,7 +151,21 @@
     "link": "https://br.linkedin.com/jobs/view/ui-artist-at-epic-games-4416105054",
     "fonte": "LinkedIn",
     "dataPublicacao": "2026-11-28T00:00:00.000Z",
-    "dataColeta": "2026-12-07T02:58:19.611Z"
+    "dataColeta": "2026-12-08T00:16:12.738Z"
+  },
+  {
+    "vagaId": "3ed121bc376e8506",
+    "titulo": "Professor(a) de Design de Games com Unreal",
+    "estudio": "ECDD",
+    "area": "Outros",
+    "modelo": "Remoto",
+    "local": "Rio de Janeiro, Rio de Janeiro, Brazil",
+    "senioridade": "Entrada / Não especificado",
+    "descricao": "Vaga no LinkedIn: Professor(a) de Design de Games com Unreal na ECDD (Rio de Janeiro, Rio de Janeiro, Brazil). Veja detalhes no link oficial.",
+    "link": "https://br.linkedin.com/jobs/view/professor-a-de-design-de-games-com-unreal-at-ecdd-4494231106",
+    "fonte": "LinkedIn",
+    "dataPublicacao": "2026-11-27T00:00:00.000Z",
+    "dataColeta": "2026-12-08T00:16:09.934Z"
   },
   {
     "vagaId": "022f9963a2c0625a",
@@ -123,7 +179,7 @@
     "link": "https://job-boards.greenhouse.io/wildlifestudios/jobs/8944410002",
     "fonte": "Greenhouse",
     "dataPublicacao": "2026-11-17T13:14:36.000Z",
-    "dataColeta": "2026-12-07T02:58:13.400Z"
+    "dataColeta": "2026-12-08T00:16:09.135Z"
   },
   {
     "vagaId": "a9dbcae4679cadda",
@@ -137,7 +193,7 @@
     "link": "https://br.linkedin.com/jobs/view/unity-developer-remote-work-ref%23310419-at-bairesdev-4491701837",
     "fonte": "LinkedIn",
     "dataPublicacao": "2026-11-17T00:00:00.000Z",
-    "dataColeta": "2026-12-07T02:58:14.663Z"
+    "dataColeta": "2026-12-08T00:16:09.934Z"
   },
   {
     "vagaId": "f7d32b02799c32a1",
@@ -151,7 +207,7 @@
     "link": "https://br.linkedin.com/jobs/view/tech-art-intern-at-wildlife-studios-4491192482",
     "fonte": "LinkedIn",
     "dataPublicacao": "2026-11-17T00:00:00.000Z",
-    "dataColeta": "2026-12-07T02:58:25.844Z"
+    "dataColeta": "2026-12-08T00:16:21.687Z"
   },
   {
     "vagaId": "25c56b8388a00b93",
@@ -165,7 +221,7 @@
     "link": "https://br.linkedin.com/jobs/view/fqa-game-tester-vaga-afirmativa-para-pcd-at-testfly-4489915566",
     "fonte": "LinkedIn",
     "dataPublicacao": "2026-11-11T00:00:00.000Z",
-    "dataColeta": "2026-12-07T02:58:21.664Z"
+    "dataColeta": "2026-12-08T00:16:17.677Z"
   },
   {
     "vagaId": "51b3e3110f674d08",
@@ -179,21 +235,7 @@
     "link": "https://job-boards.greenhouse.io/wildlifestudios/jobs/8635029002",
     "fonte": "Greenhouse",
     "dataPublicacao": "2026-11-05T14:32:03.000Z",
-    "dataColeta": "2026-12-07T02:58:13.401Z"
-  },
-  {
-    "vagaId": "1006ac32e2ecb88d",
-    "titulo": "Illustrator & DIY Craft Designer",
-    "estudio": "Petra Brands",
-    "area": "Arte & Ilustração",
-    "modelo": "Remoto",
-    "local": "São Paulo, São Paulo, Brazil",
-    "senioridade": "Entrada / Não especificado",
-    "descricao": "Vaga no LinkedIn: Illustrator & DIY Craft Designer na Petra Brands (São Paulo, São Paulo, Brazil). Veja detalhes no link oficial.",
-    "link": "https://br.linkedin.com/jobs/view/illustrator-diy-craft-designer-at-petra-brands-4494608776",
-    "fonte": "LinkedIn",
-    "dataPublicacao": "2026-10-31T00:00:00.000Z",
-    "dataColeta": "2026-12-07T02:58:16.747Z"
+    "dataColeta": "2026-12-08T00:16:09.135Z"
   },
   {
     "vagaId": "973b1e2724ceb9b5",
@@ -207,7 +249,7 @@
     "link": "https://careers.roblox.com/jobs/7705949?gh_jid=7705949",
     "fonte": "Greenhouse",
     "dataPublicacao": "2026-10-22T21:23:59.000Z",
-    "dataColeta": "2026-12-07T02:58:13.996Z"
+    "dataColeta": "2026-12-08T00:16:09.823Z"
   },
   {
     "vagaId": "6251ab753d6ddac5",
@@ -221,7 +263,7 @@
     "link": "https://careers.roblox.com/jobs/7736682?gh_jid=7736682",
     "fonte": "Greenhouse",
     "dataPublicacao": "2026-10-14T00:05:20.000Z",
-    "dataColeta": "2026-12-07T02:58:14.003Z"
+    "dataColeta": "2026-12-08T00:16:09.831Z"
   },
   {
     "vagaId": "5fcbd144a7fd1b38",
@@ -235,7 +277,21 @@
     "link": "https://br.linkedin.com/jobs/view/bilingual-spanish-qa-game-tester-at-gravity-interactive-inc-4476221249",
     "fonte": "LinkedIn",
     "dataPublicacao": "2026-10-08T00:00:00.000Z",
-    "dataColeta": "2026-12-07T02:58:21.664Z"
+    "dataColeta": "2026-12-08T00:16:17.677Z"
+  },
+  {
+    "vagaId": "8ce5798abb2ddf4f",
+    "titulo": "Product Owner, Xsolla Partner Network",
+    "estudio": "Xsolla",
+    "area": "Outros",
+    "modelo": "Remoto",
+    "local": "Remote",
+    "senioridade": "Entrada / Não especificado",
+    "descricao": "About You We are looking for a Product Owner to join the team behind Xsolla Partner Network (XPN). The role is based in the US, and we're open to strong candidates globally. Partner Network connects game publishers with content creators to drive discovery, engagement, and revenue. XPN is a two-sided marketplace. We help publishers run creator marketing campaigns ( xsolla.com/partner-network ), and we give creators a way to join those campaigns, along with tools to manage and grow their channels ",
+    "link": "https://jobs.lever.co/xsolla/4eb71eae-b475-45e2-899d-b6de4980721d",
+    "fonte": "Lever",
+    "dataPublicacao": "2026-10-02T18:15:02.479Z",
+    "dataColeta": "2026-12-08T00:16:13.323Z"
   },
   {
     "vagaId": "5a3e88738c023c48",
@@ -249,21 +305,21 @@
     "link": "https://br.linkedin.com/jobs/view/concept-artist-environment-props-talent-pool-latam-at-side-4465125654",
     "fonte": "LinkedIn",
     "dataPublicacao": "2026-09-11T00:00:00.000Z",
-    "dataColeta": "2026-12-07T02:58:30.831Z"
+    "dataColeta": "2026-12-08T00:16:26.644Z"
   },
   {
     "vagaId": "587fb9a3257fbef0",
     "titulo": "Concept Artist Character - Talent Pool (LATAM)",
     "estudio": "Side",
     "area": "Arte & Ilustração",
-    "modelo": "Remoto",
+    "modelo": "Não informado",
     "local": "Greater São Paulo Area",
     "senioridade": "Assistente / Banco de Talentos",
     "descricao": "Vaga no LinkedIn: Concept Artist Character - Talent Pool (LATAM) na Side (Greater São Paulo Area). Veja detalhes no link oficial.",
     "link": "https://br.linkedin.com/jobs/view/concept-artist-character-talent-pool-latam-at-side-4465128564",
     "fonte": "LinkedIn",
     "dataPublicacao": "2026-09-11T00:00:00.000Z",
-    "dataColeta": "2026-12-07T02:58:30.831Z"
+    "dataColeta": "2026-12-08T00:16:27.421Z"
   },
   {
     "vagaId": "6ec34d06831e0c15",
@@ -277,7 +333,7 @@
     "link": "https://br.linkedin.com/jobs/view/fqa-game-tester-ingl%C3%AAs-intermediario-at-testfly-4454504051",
     "fonte": "LinkedIn",
     "dataPublicacao": "2026-08-14T00:00:00.000Z",
-    "dataColeta": "2026-12-07T02:58:21.664Z"
+    "dataColeta": "2026-12-08T00:16:17.677Z"
   },
   {
     "vagaId": "208a0edc51ac1d7e",
@@ -291,21 +347,7 @@
     "link": "https://editorapaninibrasil.gupy.io/job/eyJqb2JJZCI6MTE1OTM0NzYsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate",
     "fonte": "Gupy",
     "dataPublicacao": "2026-07-06T23:19:36.849Z",
-    "dataColeta": "2026-12-07T02:58:13.719Z"
-  },
-  {
-    "vagaId": "c7da1956a3b719ce",
-    "titulo": "VFX Artist - AI Training - Brazil",
-    "estudio": "Prolific",
-    "area": "Arte & Ilustração",
-    "modelo": "Não informado",
-    "local": "São Paulo, São Paulo, Brazil",
-    "senioridade": "Entrada / Não especificado",
-    "descricao": "Vaga no LinkedIn: VFX Artist - AI Training - Brazil na Prolific (São Paulo, São Paulo, Brazil). Veja detalhes no link oficial.",
-    "link": "https://br.linkedin.com/jobs/view/vfx-artist-ai-training-brazil-at-prolific-4393592962",
-    "fonte": "LinkedIn",
-    "dataPublicacao": "2026-03-31T00:00:00.000Z",
-    "dataColeta": "2026-12-07T02:58:18.838Z"
+    "dataColeta": "2026-12-08T00:16:09.536Z"
   },
   {
     "vagaId": "bc33fdb5ac994fa3",
@@ -319,7 +361,7 @@
     "link": "https://jobs.lever.co/larian/04cb183c-c7a0-42a5-93f9-8782b9b198a9",
     "fonte": "Lever",
     "dataPublicacao": "2025-05-15T10:57:35.766Z",
-    "dataColeta": "2026-12-07T02:58:13.814Z"
+    "dataColeta": "2026-12-08T00:16:11.219Z"
   },
   {
     "vagaId": "27238260ef041b62",
@@ -333,7 +375,7 @@
     "link": "https://institutoeldorado.gupy.io/job/eyJqb2JJZCI6NjQ3ODMzNCwic291cmNlIjoibWNwX2NhbmRpZGF0ZSJ9?jobBoardSource=mcp_candidate",
     "fonte": "Gupy",
     "dataPublicacao": "2023-12-21T11:54:06.005Z",
-    "dataColeta": "2026-12-07T02:58:13.925Z"
+    "dataColeta": "2026-12-08T00:16:09.758Z"
   },
   {
     "vagaId": "4ff0a0b61e511725",
@@ -347,6 +389,6 @@
     "link": "https://sejaumcriadordeexperiencias.gupy.io/job/eyJqb2JJZCI6MjU5MDgzMywic291cmNlIjoibWNwX2NhbmRpZGF0ZSJ9?jobBoardSource=mcp_candidate",
     "fonte": "Gupy",
     "dataPublicacao": "2022-07-12T14:01:51.000Z",
-    "dataColeta": "2026-12-07T02:58:13.719Z"
+    "dataColeta": "2026-12-08T00:16:09.536Z"
   }
 ]
