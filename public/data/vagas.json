@@ -11,7 +11,7 @@
     "link": "https://br.linkedin.com/jobs/view/ui-artist-at-epic-games-4405729181",
     "fonte": "LinkedIn",
     "dataPublicacao": "2026-12-20T00:00:00.000Z",
-    "dataColeta": "2026-12-20T15:55:44.457Z"
+    "dataColeta": "2026-12-21T00:53:06.512Z"
   },
   {
     "vagaId": "4560b40db77a8778",
@@ -25,21 +25,7 @@
     "link": "https://br.linkedin.com/jobs/view/unity-developer-remote-work-at-bairesdev-4502995052",
     "fonte": "LinkedIn",
     "dataPublicacao": "2026-12-18T00:00:00.000Z",
-    "dataColeta": "2026-12-20T15:55:43.691Z"
-  },
-  {
-    "vagaId": "dd9da3a85d6710bd",
-    "titulo": "Software Engineer (Unity) - Remote Work",
-    "estudio": "BairesDev",
-    "area": "Outros",
-    "modelo": "Remoto",
-    "local": "Brazil",
-    "senioridade": "Entrada / Não especificado",
-    "descricao": "Vaga no LinkedIn: Software Engineer (Unity) - Remote Work na BairesDev (Brazil). Veja detalhes no link oficial.",
-    "link": "https://br.linkedin.com/jobs/view/software-engineer-unity-remote-work-at-bairesdev-4501265688",
-    "fonte": "LinkedIn",
-    "dataPublicacao": "2026-12-14T00:00:00.000Z",
-    "dataColeta": "2026-12-20T15:55:51.433Z"
+    "dataColeta": "2026-12-21T00:53:05.710Z"
   },
   {
     "vagaId": "f7d32b02799c32a1",
@@ -53,7 +39,7 @@
     "link": "https://br.linkedin.com/jobs/view/tech-art-intern-at-wildlife-studios-4491192482",
     "fonte": "LinkedIn",
     "dataPublicacao": "2026-12-14T00:00:00.000Z",
-    "dataColeta": "2026-12-20T15:55:54.731Z"
+    "dataColeta": "2026-12-21T00:53:16.650Z"
   },
   {
     "vagaId": "26e8666c80464ecf",
@@ -67,7 +53,7 @@
     "link": "https://br.linkedin.com/jobs/view/3d-designer-unreal-engine-remote-work-ref%23309206-at-bairesdev-4487021405",
     "fonte": "LinkedIn",
     "dataPublicacao": "2026-12-01T00:00:00.000Z",
-    "dataColeta": "2026-12-20T15:55:44.457Z"
+    "dataColeta": "2026-12-21T00:53:06.512Z"
   },
   {
     "vagaId": "71c232c39aabda34",
@@ -81,7 +67,7 @@
     "link": "https://br.linkedin.com/jobs/view/analista-de-qa-quality-assurance-at-hands-on-4494595771",
     "fonte": "LinkedIn",
     "dataPublicacao": "2026-12-01T00:00:00.000Z",
-    "dataColeta": "2026-12-20T15:55:59.464Z"
+    "dataColeta": "2026-12-21T00:53:20.759Z"
   },
   {
     "vagaId": "3ed121bc376e8506",
@@ -95,7 +81,7 @@
     "link": "https://br.linkedin.com/jobs/view/professor-a-de-design-de-games-com-unreal-at-ecdd-4494231106",
     "fonte": "LinkedIn",
     "dataPublicacao": "2026-11-27T00:00:00.000Z",
-    "dataColeta": "2026-12-20T15:55:42.925Z"
+    "dataColeta": "2026-12-21T00:53:04.979Z"
   },
   {
     "vagaId": "022f9963a2c0625a",
@@ -109,7 +95,7 @@
     "link": "https://job-boards.greenhouse.io/wildlifestudios/jobs/8944410002",
     "fonte": "Greenhouse",
     "dataPublicacao": "2026-11-17T13:14:36.000Z",
-    "dataColeta": "2026-12-20T15:55:42.231Z"
+    "dataColeta": "2026-12-21T00:53:04.292Z"
   },
   {
     "vagaId": "a9dbcae4679cadda",
@@ -123,7 +109,7 @@
     "link": "https://br.linkedin.com/jobs/view/unity-developer-remote-work-ref%23310419-at-bairesdev-4491701837",
     "fonte": "LinkedIn",
     "dataPublicacao": "2026-11-17T00:00:00.000Z",
-    "dataColeta": "2026-12-20T15:55:42.925Z"
+    "dataColeta": "2026-12-21T00:53:04.979Z"
   },
   {
     "vagaId": "25c56b8388a00b93",
@@ -137,7 +123,7 @@
     "link": "https://br.linkedin.com/jobs/view/fqa-game-tester-vaga-afirmativa-para-pcd-at-testfly-4489915566",
     "fonte": "LinkedIn",
     "dataPublicacao": "2026-11-11T00:00:00.000Z",
-    "dataColeta": "2026-12-20T15:55:49.805Z"
+    "dataColeta": "2026-12-21T00:53:11.771Z"
   },
   {
     "vagaId": "51b3e3110f674d08",
@@ -151,7 +137,21 @@
     "link": "https://job-boards.greenhouse.io/wildlifestudios/jobs/8635029002",
     "fonte": "Greenhouse",
     "dataPublicacao": "2026-11-05T14:32:03.000Z",
-    "dataColeta": "2026-12-20T15:55:42.232Z"
+    "dataColeta": "2026-12-21T00:53:04.293Z"
+  },
+  {
+    "vagaId": "54892be3e3b0bcaf",
+    "titulo": "Unity Software Development Engineer in Test (SDET)",
+    "estudio": "Game Companies",
+    "area": "Outros",
+    "modelo": "Remoto",
+    "local": "São Paulo, São Paulo, Brazil",
+    "senioridade": "Entrada / Não especificado",
+    "descricao": "Vaga no LinkedIn: Unity Software Development Engineer in Test (SDET) na Game Companies (São Paulo, São Paulo, Brazil). Veja detalhes no link oficial.",
+    "link": "https://br.linkedin.com/jobs/view/unity-software-development-engineer-in-test-sdet-at-game-companies-4494553430",
+    "fonte": "LinkedIn",
+    "dataPublicacao": "2026-11-05T00:00:00.000Z",
+    "dataColeta": "2026-12-21T00:53:11.771Z"
   },
   {
     "vagaId": "973b1e2724ceb9b5",
@@ -165,7 +165,7 @@
     "link": "https://careers.roblox.com/jobs/7705949?gh_jid=7705949",
     "fonte": "Greenhouse",
     "dataPublicacao": "2026-10-22T21:23:59.000Z",
-    "dataColeta": "2026-12-20T15:55:42.972Z"
+    "dataColeta": "2026-12-21T00:53:05.284Z"
   },
   {
     "vagaId": "6251ab753d6ddac5",
@@ -179,7 +179,7 @@
     "link": "https://careers.roblox.com/jobs/7736682?gh_jid=7736682",
     "fonte": "Greenhouse",
     "dataPublicacao": "2026-10-14T00:05:20.000Z",
-    "dataColeta": "2026-12-20T15:55:42.977Z"
+    "dataColeta": "2026-12-21T00:53:05.293Z"
   },
   {
     "vagaId": "5fcbd144a7fd1b38",
@@ -193,7 +193,7 @@
     "link": "https://br.linkedin.com/jobs/view/bilingual-spanish-qa-game-tester-at-gravity-interactive-inc-4476221249",
     "fonte": "LinkedIn",
     "dataPublicacao": "2026-10-08T00:00:00.000Z",
-    "dataColeta": "2026-12-20T15:55:50.646Z"
+    "dataColeta": "2026-12-21T00:53:12.542Z"
   },
   {
     "vagaId": "8ce5798abb2ddf4f",
@@ -207,35 +207,7 @@
     "link": "https://jobs.lever.co/xsolla/4eb71eae-b475-45e2-899d-b6de4980721d",
     "fonte": "Lever",
     "dataPublicacao": "2026-10-02T18:15:02.479Z",
-    "dataColeta": "2026-12-20T15:55:43.166Z"
-  },
-  {
-    "vagaId": "5a3e88738c023c48",
-    "titulo": "Concept Artist Environment/Props - Talent Pool (LATAM)",
-    "estudio": "Side",
-    "area": "Arte & Ilustração",
-    "modelo": "Não informado",
-    "local": "São Paulo, São Paulo, Brazil",
-    "senioridade": "Assistente / Banco de Talentos",
-    "descricao": "Vaga no LinkedIn: Concept Artist Environment/Props - Talent Pool (LATAM) na Side (São Paulo, São Paulo, Brazil). Veja detalhes no link oficial.",
-    "link": "https://br.linkedin.com/jobs/view/concept-artist-environment-props-talent-pool-latam-at-side-4465125654",
-    "fonte": "LinkedIn",
-    "dataPublicacao": "2026-09-11T00:00:00.000Z",
-    "dataColeta": "2026-12-20T15:56:00.797Z"
-  },
-  {
-    "vagaId": "587fb9a3257fbef0",
-    "titulo": "Concept Artist Character - Talent Pool (LATAM)",
-    "estudio": "Side",
-    "area": "Arte & Ilustração",
-    "modelo": "Não informado",
-    "local": "São Paulo, São Paulo, Brazil",
-    "senioridade": "Assistente / Banco de Talentos",
-    "descricao": "Vaga no LinkedIn: Concept Artist Character - Talent Pool (LATAM) na Side (São Paulo, São Paulo, Brazil). Veja detalhes no link oficial.",
-    "link": "https://br.linkedin.com/jobs/view/concept-artist-character-talent-pool-latam-at-side-4465128564",
-    "fonte": "LinkedIn",
-    "dataPublicacao": "2026-09-11T00:00:00.000Z",
-    "dataColeta": "2026-12-20T15:56:00.797Z"
+    "dataColeta": "2026-12-21T00:53:15.094Z"
   },
   {
     "vagaId": "6ec34d06831e0c15",
@@ -249,7 +221,7 @@
     "link": "https://br.linkedin.com/jobs/view/fqa-game-tester-ingl%C3%AAs-intermediario-at-testfly-4454504051",
     "fonte": "LinkedIn",
     "dataPublicacao": "2026-08-14T00:00:00.000Z",
-    "dataColeta": "2026-12-20T15:55:49.805Z"
+    "dataColeta": "2026-12-21T00:53:11.771Z"
   },
   {
     "vagaId": "208a0edc51ac1d7e",
@@ -263,7 +235,7 @@
     "link": "https://editorapaninibrasil.gupy.io/job/eyJqb2JJZCI6MTE1OTM0NzYsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate",
     "fonte": "Gupy",
     "dataPublicacao": "2026-07-06T23:19:36.849Z",
-    "dataColeta": "2026-12-20T15:55:43.407Z"
+    "dataColeta": "2026-12-21T00:53:05.600Z"
   },
   {
     "vagaId": "bc33fdb5ac994fa3",
@@ -277,7 +249,7 @@
     "link": "https://jobs.lever.co/larian/04cb183c-c7a0-42a5-93f9-8782b9b198a9",
     "fonte": "Lever",
     "dataPublicacao": "2025-05-15T10:57:35.766Z",
-    "dataColeta": "2026-12-20T15:55:42.745Z"
+    "dataColeta": "2026-12-21T00:53:04.530Z"
   },
   {
     "vagaId": "27238260ef041b62",
@@ -291,7 +263,7 @@
     "link": "https://institutoeldorado.gupy.io/job/eyJqb2JJZCI6NjQ3ODMzNCwic291cmNlIjoibWNwX2NhbmRpZGF0ZSJ9?jobBoardSource=mcp_candidate",
     "fonte": "Gupy",
     "dataPublicacao": "2023-12-21T11:54:06.005Z",
-    "dataColeta": "2026-12-20T15:55:43.921Z"
+    "dataColeta": "2026-12-21T00:53:06.208Z"
   },
   {
     "vagaId": "4ff0a0b61e511725",
@@ -305,6 +277,6 @@
     "link": "https://sejaumcriadordeexperiencias.gupy.io/job/eyJqb2JJZCI6MjU5MDgzMywic291cmNlIjoibWNwX2NhbmRpZGF0ZSJ9?jobBoardSource=mcp_candidate",
     "fonte": "Gupy",
     "dataPublicacao": "2022-07-12T14:01:51.000Z",
-    "dataColeta": "2026-12-20T15:55:43.407Z"
+    "dataColeta": "2026-12-21T00:53:05.600Z"
   }
 ]
