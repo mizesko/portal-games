@@ -1,19 +1,5 @@
 [
   {
-    "vagaId": "19b4531afedd4360",
-    "titulo": "Customer Success Producer (Vietnam)",
-    "estudio": "Aghanim",
-    "area": "Arte & Ilustração",
-    "modelo": "Remoto",
-    "local": "Remoto (Vietnam)",
-    "senioridade": "Entrada / Não especificado",
-    "descricao": "Aghanim is an integrated commerce, liveops automation, community engagement, and payments platform for video games. Mobile games have traditionally depended on app stores for distribution, payments, and player relationships. We believe there is a better way. Aghanim helps game studios build direct relationships with players, sell directly, and build their future on their own terms. Today, more than 200 games worldwide are already building this future with Aghanim. Our team brings together people",
-    "link": "https://jobicy.com/jobs/171646-customer-success-producer-vietnam-2",
-    "fonte": "Jobicy",
-    "dataPublicacao": "2026-12-25T21:25:20.000Z",
-    "dataColeta": "2027-01-01T02:22:14.679Z"
-  },
-  {
     "vagaId": "3e2b0161009c2249",
     "titulo": "UI Artist",
     "estudio": "Epic Games",
@@ -25,21 +11,7 @@
     "link": "https://br.linkedin.com/jobs/view/ui-artist-at-epic-games-4405729181",
     "fonte": "LinkedIn",
     "dataPublicacao": "2026-12-20T00:00:00.000Z",
-    "dataColeta": "2027-01-01T02:22:16.577Z"
-  },
-  {
-    "vagaId": "47a08acb6d936cc1",
-    "titulo": "3D Artist",
-    "estudio": "Sul Design",
-    "area": "Arte & Ilustração",
-    "modelo": "Remoto",
-    "local": "Curitiba, Paraná, Brazil",
-    "senioridade": "Entrada / Não especificado",
-    "descricao": "Vaga no LinkedIn: 3D Artist na Sul Design (Curitiba, Paraná, Brazil). Veja detalhes no link oficial.",
-    "link": "https://br.linkedin.com/jobs/view/3d-artist-at-sul-design-4496476139",
-    "fonte": "LinkedIn",
-    "dataPublicacao": "2026-12-07T00:00:00.000Z",
-    "dataColeta": "2027-01-01T02:22:19.692Z"
+    "dataColeta": "2027-01-01T18:41:32.448Z"
   },
   {
     "vagaId": "022f9963a2c0625a",
@@ -53,7 +25,7 @@
     "link": "https://job-boards.greenhouse.io/wildlifestudios/jobs/8944410002",
     "fonte": "Greenhouse",
     "dataPublicacao": "2026-11-17T13:14:36.000Z",
-    "dataColeta": "2027-01-01T02:22:14.330Z"
+    "dataColeta": "2027-01-01T18:41:30.680Z"
   },
   {
     "vagaId": "a9dbcae4679cadda",
@@ -67,7 +39,7 @@
     "link": "https://br.linkedin.com/jobs/view/unity-developer-remote-work-ref%23310419-at-bairesdev-4491701837",
     "fonte": "LinkedIn",
     "dataPublicacao": "2026-11-17T00:00:00.000Z",
-    "dataColeta": "2027-01-01T02:22:15.711Z"
+    "dataColeta": "2027-01-01T18:41:38.791Z"
   },
   {
     "vagaId": "51b3e3110f674d08",
@@ -81,7 +53,21 @@
     "link": "https://job-boards.greenhouse.io/wildlifestudios/jobs/8635029002",
     "fonte": "Greenhouse",
     "dataPublicacao": "2026-11-05T14:32:03.000Z",
-    "dataColeta": "2027-01-01T02:22:14.330Z"
+    "dataColeta": "2027-01-01T18:41:30.681Z"
+  },
+  {
+    "vagaId": "54892be3e3b0bcaf",
+    "titulo": "Unity Software Development Engineer in Test (SDET)",
+    "estudio": "Game Companies",
+    "area": "Outros",
+    "modelo": "Não informado",
+    "local": "São Paulo, São Paulo, Brazil",
+    "senioridade": "Entrada / Não especificado",
+    "descricao": "Vaga no LinkedIn: Unity Software Development Engineer in Test (SDET) na Game Companies (São Paulo, São Paulo, Brazil). Veja detalhes no link oficial.",
+    "link": "https://br.linkedin.com/jobs/view/unity-software-development-engineer-in-test-sdet-at-game-companies-4494553430",
+    "fonte": "LinkedIn",
+    "dataPublicacao": "2026-11-05T00:00:00.000Z",
+    "dataColeta": "2027-01-01T18:41:38.791Z"
   },
   {
     "vagaId": "973b1e2724ceb9b5",
@@ -95,7 +81,7 @@
     "link": "https://careers.roblox.com/jobs/7705949?gh_jid=7705949",
     "fonte": "Greenhouse",
     "dataPublicacao": "2026-10-22T21:23:59.000Z",
-    "dataColeta": "2027-01-01T02:22:15.126Z"
+    "dataColeta": "2027-01-01T18:41:31.470Z"
   },
   {
     "vagaId": "6251ab753d6ddac5",
@@ -109,7 +95,7 @@
     "link": "https://careers.roblox.com/jobs/7736682?gh_jid=7736682",
     "fonte": "Greenhouse",
     "dataPublicacao": "2026-10-14T00:05:20.000Z",
-    "dataColeta": "2027-01-01T02:22:15.134Z"
+    "dataColeta": "2027-01-01T18:41:31.477Z"
   },
   {
     "vagaId": "8ce5798abb2ddf4f",
@@ -123,35 +109,21 @@
     "link": "https://jobs.lever.co/xsolla/4eb71eae-b475-45e2-899d-b6de4980721d",
     "fonte": "Lever",
     "dataPublicacao": "2026-10-02T18:15:02.479Z",
-    "dataColeta": "2027-01-01T02:22:14.962Z"
+    "dataColeta": "2027-01-01T18:41:31.996Z"
   },
   {
-    "vagaId": "5a3e88738c023c48",
-    "titulo": "Concept Artist Environment/Props - Talent Pool (LATAM)",
-    "estudio": "Side",
-    "area": "Arte & Ilustração",
-    "modelo": "Não informado",
-    "local": "São Paulo, São Paulo, Brazil",
-    "senioridade": "Assistente / Banco de Talentos",
-    "descricao": "Vaga no LinkedIn: Concept Artist Environment/Props - Talent Pool (LATAM) na Side (São Paulo, São Paulo, Brazil). Veja detalhes no link oficial.",
-    "link": "https://br.linkedin.com/jobs/view/concept-artist-environment-props-talent-pool-latam-at-side-4465125654",
+    "vagaId": "6ec34d06831e0c15",
+    "titulo": "FQA Game Tester | Inglês Intermediario",
+    "estudio": "TestFly",
+    "area": "QA & Game Tester",
+    "modelo": "Remoto",
+    "local": "Greater São Paulo Area",
+    "senioridade": "Entrada / Não especificado",
+    "descricao": "Vaga no LinkedIn: FQA Game Tester | Inglês Intermediario na TestFly (Greater São Paulo Area). Veja detalhes no link oficial.",
+    "link": "https://br.linkedin.com/jobs/view/fqa-game-tester-ingl%C3%AAs-intermediario-at-testfly-4454504051",
     "fonte": "LinkedIn",
-    "dataPublicacao": "2026-09-11T00:00:00.000Z",
-    "dataColeta": "2027-01-01T02:22:17.346Z"
-  },
-  {
-    "vagaId": "587fb9a3257fbef0",
-    "titulo": "Concept Artist Character - Talent Pool (LATAM)",
-    "estudio": "Side",
-    "area": "Arte & Ilustração",
-    "modelo": "Não informado",
-    "local": "São Paulo, São Paulo, Brazil",
-    "senioridade": "Assistente / Banco de Talentos",
-    "descricao": "Vaga no LinkedIn: Concept Artist Character - Talent Pool (LATAM) na Side (São Paulo, São Paulo, Brazil). Veja detalhes no link oficial.",
-    "link": "https://br.linkedin.com/jobs/view/concept-artist-character-talent-pool-latam-at-side-4465128564",
-    "fonte": "LinkedIn",
-    "dataPublicacao": "2026-09-11T00:00:00.000Z",
-    "dataColeta": "2027-01-01T02:22:17.346Z"
+    "dataPublicacao": "2026-08-14T00:00:00.000Z",
+    "dataColeta": "2027-01-01T18:41:41.364Z"
   },
   {
     "vagaId": "208a0edc51ac1d7e",
@@ -165,7 +137,7 @@
     "link": "https://editorapaninibrasil.gupy.io/job/eyJqb2JJZCI6MTE1OTM0NzYsInNvdXJjZSI6Im1jcF9jYW5kaWRhdGUifQ==?jobBoardSource=mcp_candidate",
     "fonte": "Gupy",
     "dataPublicacao": "2026-07-06T23:19:36.849Z",
-    "dataColeta": "2027-01-01T02:22:16.017Z"
+    "dataColeta": "2027-01-01T18:41:31.711Z"
   },
   {
     "vagaId": "bc33fdb5ac994fa3",
@@ -179,7 +151,7 @@
     "link": "https://jobs.lever.co/larian/04cb183c-c7a0-42a5-93f9-8782b9b198a9",
     "fonte": "Lever",
     "dataPublicacao": "2025-05-15T10:57:35.766Z",
-    "dataColeta": "2027-01-01T02:22:14.565Z"
+    "dataColeta": "2027-01-01T18:41:30.972Z"
   },
   {
     "vagaId": "27238260ef041b62",
@@ -193,7 +165,7 @@
     "link": "https://institutoeldorado.gupy.io/job/eyJqb2JJZCI6NjQ3ODMzNCwic291cmNlIjoibWNwX2NhbmRpZGF0ZSJ9?jobBoardSource=mcp_candidate",
     "fonte": "Gupy",
     "dataPublicacao": "2023-12-21T11:54:06.005Z",
-    "dataColeta": "2027-01-01T02:22:16.923Z"
+    "dataColeta": "2027-01-01T18:41:32.202Z"
   },
   {
     "vagaId": "4ff0a0b61e511725",
@@ -207,6 +179,6 @@
     "link": "https://sejaumcriadordeexperiencias.gupy.io/job/eyJqb2JJZCI6MjU5MDgzMywic291cmNlIjoibWNwX2NhbmRpZGF0ZSJ9?jobBoardSource=mcp_candidate",
     "fonte": "Gupy",
     "dataPublicacao": "2022-07-12T14:01:51.000Z",
-    "dataColeta": "2027-01-01T02:22:16.017Z"
+    "dataColeta": "2027-01-01T18:41:31.711Z"
   }
 ]
